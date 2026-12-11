@@ -12,5 +12,9 @@
 - **System File Picker (`DocumentsProvider`):** Access your III TCloud files directly from Android's system **Open from** sidebar in other apps.
 - **Auto-Backup (`WorkManager`):** Scheduled background folder backup with Wi-Fi-only toggle and zero-AI smart duplicate skipping.
 
+## Download APK
+- **Latest Release (v1.0.9):** [Download III_TCloud-v1.0.9.apk](https://github.com/aslamnip/iii-tcloud/releases/download/v1.0.9/III_TCloud-v1.0.9.apk)
+- **All Releases:** https://github.com/aslamnip/iii-tcloud/releases
+
 ## Official Channel
 - Telegram: https://t.me/iiisoft
