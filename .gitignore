@@ -1,0 +1,29 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Gradle files
+.gradle/
+build/
+app/build/
+
+# Local configuration & IDE
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystores / secrets
+*.jks
+*.keystore
+*.p12
+
+# Temporary UI dump / debug files
+tc_*.xml
+tcloud_init*.xml

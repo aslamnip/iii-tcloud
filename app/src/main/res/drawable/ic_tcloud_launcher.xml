@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark Navy Squircle Base -->
+    <path
+        android:fillColor="#0E1525"
+        android:pathData="M24,6 L84,6 A18,18 0 0,1 102,24 L102,84 A18,18 0 0,1 84,102 L24,102 A18,18 0 0,1 6,84 L6,24 A18,18 0 0,1 24,6 Z" />
+    <!-- Subtle Cyan Border -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00B4D8"
+        android:strokeWidth="2.5"
+        android:pathData="M24,8 L84,8 A16,16 0 0,1 100,24 L100,84 A16,16 0 0,1 84,100 L24,100 A16,16 0 0,1 8,84 L8,24 A16,16 0 0,1 24,8 Z" />
+    <!-- Cloud Silhouette -->
+    <path
+        android:fillColor="#1E3A5F"
+        android:pathData="M34,72 L75,72 C83.5,72 90,65.5 90,57 C90,49.2 84.1,42.8 76.5,42.1 C73.8,32.2 64.8,25 54,25 C42.2,25 32.5,33.6 30.8,44.9 C23.6,46.2 18,52.5 18,60 C18,66.8 23.6,72 34,72 Z" />
+    <!-- Telegram-inspired Aero Arrow + III Bars -->
+    <path
+        android:fillColor="#00D4FF"
+        android:pathData="M34,55 L74,39 L63,70 L53,58 L67,45 L47,56 Z" />
+    <!-- III Signature Pillars at Top -->
+    <path android:fillColor="#F5B041" android:pathData="M43,15 h4 v7 h-4 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M52,13 h4 v9 h-4 z" />
+    <path android:fillColor="#F5B041" android:pathData="M61,15 h4 v7 h-4 z" />
+</vector>
